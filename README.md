@@ -9,7 +9,7 @@ The repository covers three parts of the analysis:
 ## Data
 
 ### Input data used in the study
-
+- Data of 9F is in 9F_genome directory
 - dRNA-seq data of *B. licheniformis*: NCBI BioProject PRJNA188930 (Wiegand et al., 2013).
 - Reference genome: *B. licheniformis* ATCC 14580, accession: GCF_034478925.1.
 - *B. licheniformis* and *B. paralicheniformis* genomes: genome metadata are in `data/B.lichen_paralichen_metadata.xlsx`
