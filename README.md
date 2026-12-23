@@ -21,10 +21,12 @@ The repository covers three parts of the analysis:
 
 **1.2 Removal of TSSs inside CDS** – `02_filter_tss.py`
 - Removes TSSs that fall inside a CDS on the same strand and adds the distances to the upstream and downstream CDS.
+- Removes overlapping promoter sequences that have been extracted from TSSs.
 
 **1.3 Negative set** – `03_create_negative_set.py`
+- Samples 100bp sequences from intergenic region that is 100bp from promoter sequences and does not have 5' end position in TEX(+) RNA-seq data.
 - Samples non-overlapping 100 bp windows without `N` from CDS regions, excluding the first 100 bp of each CDS.
-- Need to create dataset composed of positive set(promoter) and negative set.
+- Need to create dataset composed of positive set(promoter with redundant sequences removed) and negative set.
 
 **1.4 CNN training with Optuna** – `04_train_cnn_optuna.py`
 - Train the CNN model with the dataset. Creates multiple models with multiple configurations.
